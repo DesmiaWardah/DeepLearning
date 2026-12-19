@@ -1,0 +1,3 @@
+method,dataset,split,psnr,ssim,l1
+Input,SIDD,val,26.953207,0.546444,0.040711
+DnCNN,SIDD,val,34.323323,0.887851,0.015437

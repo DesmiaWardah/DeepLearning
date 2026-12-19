@@ -1,0 +1,1 @@
+[{"name": "Restormer", "dataset": "SIDD", "file": "main.pth", "kind": "main", "multiple": 1, "epoch": 4, "val_psnr": 36.975126038952006, "loss": "l1", "patch": 256, "run": "ISI_NAMA_FOLDER_RUN", "history_checked": false}]
